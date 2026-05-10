@@ -1,0 +1,1018 @@
+
+
+
+@media (max-width:480px){
+
+           header {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        background: #000;
+    }
+
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 15px;
+    }
+
+    #meanu {
+        display: none;
+        width: 100%;
+    }
+
+    #meanu ul {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 10px 0;
+        margin: 0;
+    }
+
+    #meanu ul li {
+        width: 100%;
+    }
+
+    #meanu ul li a {
+        display: block;
+        width: 100%;
+        padding: 10px;
+    }
+
+    #meanu.active {
+        display: block;
+    }
+
+    #soical-link {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+                                            /* home  */
+
+    /* #Home{
+        margin-top: 250px;
+    } */
+
+    .Home-content{
+        /* margin: auto; */
+        width: 100%;
+        margin-top: 200px;
+        padding: 0%;
+      
+
+}
+#Home h3,h1,p{
+    
+    letter-spacing: 0px;
+    margin-right: 50px;
+
+}
+.home-button {
+    display: flex;
+    gap: 15px;
+    margin-right: 50px;
+   
+}
+
+
+    .home-image{
+        margin-top: -850px;
+        /* margin-left: 50px; */
+        
+    }
+    .home-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+
+    }
+                                                    /* about */
+
+    #About{
+        margin-top: 100px;
+    }
+    #About h5{
+        padding: 0%;
+        margin-left: 100px;
+        
+    }
+     #About h1{
+        padding: 0%;
+        margin-left: 100px;
+        margin-top: 20px;
+    }
+     .About-text{
+        width: 100%;
+        font-style: normal;
+        margin-left: 10px;
+    }
+    .box-container{
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        }
+
+    .cvbox{
+        margin: 0%;
+        margin-top: 50px;
+        margin-left: 40px;
+        width: 80%;
+    }
+
+                                        /* skill */
+
+    #skill{
+        margin-top: 100px;
+       
+    }
+
+     #skill h5{
+       padding: 0%;
+        margin-left: 100px;
+        
+    }
+    #skill h1{
+        padding: 0%;
+        margin-left: 100px;
+        margin-top: 20px;
+    }
+
+      .containar-bar{
+    width: 100%;
+    }
+
+                                                /* Services */
+
+
+    #service{
+       margin-top: 100px;
+       
+    }
+    #service h5{
+         padding: 0%;
+        margin-left: 100px;
+        
+    }
+    #service h1{
+       padding: 0%;
+        margin-left: 100px;
+        margin-top: 20px;
+    }
+
+
+     .services-grid{
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        
+        
+    }
+    .service-card{
+       /* width: 700px; */
+       width: 100%;
+       margin-top: 20px;
+       
+        
+       
+    }
+
+
+                                                    /* portfolio */
+#portfolio{
+        margin-top: 100px;
+       
+    }
+    #portfolio h5{
+        padding: 0%;
+        margin-left: 100px;
+    }
+    #portfolio h1{
+       padding: 0%;
+        margin-left: 100px;
+        margin-top: 20px;
+    }
+
+
+       .portfolio{
+        width: 100%;
+    }
+     .portfolio-card {
+    /* width: 700px; */
+    /* margin-left: 40px; */
+    width: 100%;
+}
+
+.portfolio-box{
+        /* width: 700px; */
+        /* margin-left: 40px; */
+        width: 100%;
+    }
+
+
+                                    /* contact me  */
+
+
+
+#contact{
+        margin-top: 100px;
+       
+    }
+    #contact h5{
+        padding: 0%;
+        margin-left: 100px;
+    }
+    #contact h1{
+       padding: 0%;
+        margin-left: 100px;
+        margin-top: 20px;
+    }
+
+    .contact-text{
+        width: 100%;
+    }
+    .contact-icon{
+        width: 100%;
+        text-align: center;
+       
+    }
+    form{
+         width: 100%;
+         margin: 0%;
+
+    }
+
+                                                /* footer  */
+
+    .footer-head{
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .footer-bottom{
+        width: 100%;
+        text-align: center;
+
+        margin-top: 20px;
+    }
+
+    .social-links{
+        width: 100%;
+    }
+
+      
+}
+
+
+
+@media (min-width:481px) and (max-width:768px){
+
+
+           header {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        background: #000;
+    }
+
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 15px;
+    }
+
+    #meanu {
+        display: none;
+        width: 100%;
+    }
+
+    #meanu ul {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 10px 0;
+        margin: 0;
+    }
+
+    #meanu ul li {
+        width: 100%;
+    }
+
+    #meanu ul li a {
+        display: block;
+        width: 100%;
+        padding: 10px;
+    }
+
+    #meanu.active {
+        display: block;
+    }
+
+    #soical-link {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+
+                                                    /* Home  */
+
+
+.Home-content{
+        margin: auto;
+
+}
+#Home h3,h1,p{
+    
+    letter-spacing: 0px;
+    margin-left: -50px;
+
+}
+.home-button {
+    display: flex;
+    gap: 15px;
+    /* margin-top: 15px; */
+    margin-left: -50px;
+   
+}
+
+
+    .home-image{
+        margin-top: -300px;
+        margin-left: 400px;
+        
+    }
+    .home-image img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+
+    }
+                                                    /* about */
+
+    #About{
+        margin-top: 100px;
+    }
+    #About h5{
+        padding: 0%;
+        margin-left: 300px;
+        
+    }
+     #About h1{
+        padding: 0%;
+        margin-left: 300px;
+        margin-top: 20px;
+    }
+     .About-text{
+        font-style: normal;
+        font-weight: bold;
+        text-align: start;
+        margin-left: 80px;
+        margin-top: 50px;
+    }
+
+                                        /* skill */
+
+    #skill{
+        margin-top: 100px;
+       
+    }
+
+     #skill h5{
+       padding: 0%;
+        margin-left: 300px;
+        
+    }
+    #skill h1{
+        padding: 0%;
+        margin-left: 300px;
+        margin-top: 20px;
+    }
+
+
+      .containar-bar{
+    width: 700px; 
+    }
+
+                                                /* Services */
+
+
+    #service{
+       margin-top: 100px;
+       
+    }
+    #service h5{
+         padding: 0%;
+        margin-left: 300px;
+        
+    }
+    #service h1{
+       padding: 0%;
+        margin-left: 270px;
+        margin-top: 20px;
+    }
+
+
+     .services-grid{
+        width: 800px;
+        display: grid;
+        grid-template-rows: 300px 300px 300px;
+        grid-template-columns: 370px 370px;
+        /* text-align: center; */
+        
+        
+    }
+    .service-card{
+       /* margin-top: 20px; */
+       padding: 60px;
+       text-align: center;
+       align-content: center;
+       
+        
+       
+    }
+
+
+                                                    /* portfolio */
+#portfolio{
+        margin-top: 100px;
+       
+    }
+    #portfolio h5{
+        padding: 0%;
+        margin-left: 300px;
+    }
+    #portfolio h1{
+       padding: 0%;
+        margin-left: 270px;
+        margin-top: 20px;
+    }
+
+
+       .portfolio{
+        width: 700px;
+        margin-left: 20px;
+    }
+     .portfolio-card {
+    width: 700px;
+}
+
+.portfolio-box{
+        width: 700px;
+        text-align: center;
+       
+    }
+
+
+
+                                      /* contact me  */
+
+
+
+#contact{
+        margin-top: 100px;
+       
+    }
+    #contact h5{
+        padding: 0%;
+        margin-left: 300px;
+    }
+    #contact h1{
+       padding: 0%;
+        margin-left: 270px;
+        margin-top: 20px;
+    }
+
+    .contact-text{
+        width: 100%;
+        margin-left: 100px;
+    }
+    .contact-icon{
+        width: 100%;
+        text-align: center;
+       
+    }
+    form{
+         width: 100%;
+
+    }
+
+                                                /* footer  */
+
+    .footer-head{
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .footer-bottom{
+        width: 100%;
+        text-align: center;
+
+        margin-top: 20px;
+    }
+
+    .social-links{
+        width: 100%;
+
+        margin-left: 100px;
+    }
+
+   
+}
+                                            /* laptop screen  */
+
+@media (min-width:768px){
+
+    
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* fixed (not centre) */
+    padding: 15px 20px;
+    background: #000;
+    color: #fff;
+    position: relative;
+}
+
+/* LOGO */
+#log a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+#log a:hover{
+    color: #0dcaf0;
+}
+
+/* MENU */
+#meanu ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+#meanu a {
+    color: #fff;
+    text-decoration: none;
+}
+
+#meanu a:hover{
+    color: #0dcaf0;
+}
+
+/* SOCIAL */
+#soical-link a {
+    margin-left: 10px;
+    color: #fff;
+    text-decoration: none;
+}
+#soical-link a:hover{
+    color: #0dcaf0;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    display: none;
+    font-size: 26px;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+
+#Home{
+    margin-top: 150px;
+}
+.Home-content{
+    margin-top: 60px;
+    margin-left: 100px;
+   
+
+}
+
+/* Home Text Styling */
+#Home h3 {
+    font-size: 100px;
+    color: #0dcaf0;
+    margin-bottom: 10px;
+    margin-top: -50px;
+    letter-spacing: 5px;
+
+}
+
+#Home h1 {
+    font-size: 80px;
+    font-weight: 700px;
+    margin-bottom: 10px;
+}
+
+#Home p {
+    font-size: 30px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* Buttons Container */
+.home-button {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+   
+}
+
+/* Button Design */
+.home-button .btn {
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    border: 1px solid #0dcaf0;
+     transition: 0.3s;
+     font-weight: bold;
+
+}
+
+.home-button .btn a{
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+}
+
+.home-button .btn:hover {
+    background-color: #0dcaf0;
+    color: #000 ;
+     transform: translateY(-5px); /* move up */
+}
+
+
+span,strong{
+    font-weight: bold;
+    color: #0dcaf0;
+}
+
+/* Home Image Styling */
+.home-image {
+    display: flex;
+    justify-content: centre;
+    align-items: centre;
+    margin-left: 70px;
+    
+    
+}
+
+/* Make image circle */
+.home-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%; /* circle */
+
+    /* Stylish effects */
+    border: 3px solid #0dcaf0; /* Bootstrap info colour */
+    box-shadow: 0 0 25px rgba(13, 202, 240, 0.5);
+
+    transition: 0.4s;
+}
+
+/* Hover effect */
+.home-image img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px rgba(13, 202, 240, 0.8);
+}
+
+/* Animation */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Apply animation to image */
+.home-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+
+    border: 4px solid #0dcaf0;
+    box-shadow: 0 0 25px rgba(13, 202, 240, 0.5);
+
+    animation: float 3s ease-in-out infinite;
+}
+
+
+
+
+                                            /* ABOUT CSS */
+    #About{
+        margin-top: 150px;
+    }
+
+    #About h5{
+        margin-left: 600px;
+    }
+    #About h1{
+        margin-left: 600px;
+        margin-bottom: 50px;
+    }
+    .About-text{
+        font-style: normal;
+        font-weight: bold;
+        text-align: start;
+        margin-left: 50px;
+        width: 550px;
+        margin-top: 50px;
+    }
+    .box-container{
+        margin-left: 50px;
+        width: 550px;
+        margin-top: 50px;
+        display: grid;
+        grid-template-rows: 100px 100px;
+        grid-template-columns: 250px 250px;
+        grid-gap: 20px;
+
+    }
+    .box-1{
+        border: 1px solid #0dcaf0;
+        text-align: center;
+        align-content: center;
+        align-items: center;
+        border-radius: 10px;
+        padding: 10px;
+
+          transition: 0.4s ease; /* smooth animation */
+    }
+    .box-1:hover {
+    transform: translateY(-10px); /* move up */
+
+    box-shadow: 0 10px 25px rgba(13, 202, 240, 0.4);
+}
+    .cvbox{
+        border: 3px solid #0dcaf0;
+        border-radius: 10%;
+        width: 400px;
+        height: 350px;
+        margin-top: 200px;
+        padding: 20px;
+        margin-left: 100px;
+    }
+    .cvbox ul li{
+        list-style: none;
+        margin: 3px;
+        padding: 5px;
+
+    }
+
+
+                                            /* Skill css */
+
+    #skill{
+        margin-top: 150px;
+       
+    }
+    #skill h5{
+        margin-left: 650px;
+    }
+    #skill h1{
+        margin-left: 650px;
+        margin-bottom: 50px;
+    }
+
+    .containar-bar{
+    width: 100%; 
+    margin: auto;
+    padding: 10px;
+    }
+
+    .bar-border{
+        border: 2px solid #0dcaf0;
+        padding: 10px;
+        margin: 20px;
+        border-radius: 10px;
+         transition: 0.4s ease; /* smooth animation */
+      
+    }
+
+    .bar-info{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    
+    }
+
+
+
+/* Hover Effect */
+.bar-border:hover {
+    transform: translateY(-10px); /* move up */
+    box-shadow: 0 10px 25px rgba(13, 202, 240, 0.4);
+}
+
+
+
+                                                    /* service */
+ #service{
+        margin-top: 150px;
+       
+    }
+    #service h5{
+        margin-left: 650px;
+        
+    }
+    #service h1{
+        margin-left: 650px;
+        margin-bottom: 50px;
+    }
+    .services-grid{
+        width: 100%;
+         display: grid;
+         grid-template-rows: 250px 250px;
+         grid-template-columns: 450px 450px 450px;
+         gap: 20px; 
+    }
+    .service-card{
+        border: 2px solid #0dcaf0;
+        border-radius: 10px;
+        padding: 10%;
+        margin-left: 40px; 
+        transition: 0.4s ease; /* smooth animation */
+       
+    }
+    .service-icon{
+        text-align: center;
+        margin-bottom: 15px;
+        
+    }
+    .service-icon i{
+        font-size: 30px;
+        
+    }
+    .service-card h3{
+        text-align: center;
+    }
+
+     .service-card p{
+        text-align: center;
+    }
+
+    /* Hover Effect */
+.service-card:hover {
+    transform: translateY(-10px); /* move up */
+    box-shadow: 0 10px 25px rgba(13, 202, 240, 0.4);
+}
+
+
+                                                /* portfolio */
+#portfolio{
+        margin-top: 150px;
+       
+    }
+    #portfolio h5{
+        margin-left: 650px;
+    }
+    #portfolio h1{
+        margin-left: 650px;
+        margin-bottom: 50px;
+    }
+    .portfolio{
+        /* border: 3px solid red; */
+        width: 100%;
+    }
+     .portfolio-card {
+    width: 450px;
+    overflow: hidden; /* important for zoom effect */
+}
+    .portfolio-card img {
+    width: 100%;
+    height: 300px;
+    margin-top: 50px;
+
+    transition: 0.4s ease; /* smooth animation */
+}
+    .portfolio-box{
+        width: 450px;
+        margin-top: 5px;
+         border: 2px solid #0dcaf0;
+         border-top: none;
+          padding: 10px;
+        
+    }
+
+
+/* Hover Zoom */
+.portfolio-card:hover img {
+    transform: scale(1.1); /* zoom in */
+}
+
+
+    
+                                                /* contact me  */
+#contact{
+    margin-top: 150px;
+    width: 100%;
+}
+
+ #contact h5{
+        margin-left: 650px;
+    }
+    #contact h1{
+        margin-left: 650px;
+        margin-bottom: 50px;
+    }
+
+    /* Contact Section */
+.contact-icon {
+    background-color: #111;
+    color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Icons */
+.contact-icon i {
+    font-size: 22px;
+    margin-top: 15px;
+    display: block;
+}
+
+/* Values like number, email */
+.contact-icon p {
+    margin: 2px 0;
+    font-size: 14px;
+}
+
+/* Form Styling */
+form {
+    padding: 25px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+
+/* Footer */
+.footer {
+    color: #fff;
+    padding: 30px 0 20px;
+    margin-top: 150px;
+    align-content: center;
+}
+
+.footer-head{
+    text-align: center;
+}
+
+.footer-bottom {
+    text-align: center;
+    align-items: center;
+    align-content: center;
+}
+
+
+
+.social-links a {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 18px;
+    color: #ccc;
+    transition: 0.3s;
+    margin-left: 30px;
+    margin-top: 10px;
+    
+}
+
+.social-links a:hover {
+    color: #0d6efd;
+    transform: scale(1.2);
+}
+
+.social-links h4{
+    align-content: center;
+    /* text-align: center; */
+    margin-left: 80px;
+    margin-top: 10px;
+}
+hr{
+    border: 2px solid #0dcaf0;
+}
+
+
+
+
+
+
+}
+
+
+
